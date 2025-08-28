@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Billpulsar",
-    "slug": "Billpulsar",
+    "name": "Bill",
+    "slug": "Bill",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "billpulsar",
+    "icon": "./assets/images/react-logo@3x.png",
+    "scheme": "bill",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
